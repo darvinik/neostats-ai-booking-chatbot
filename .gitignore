@@ -1,0 +1,4 @@
+.env
+bookings.db
+venv/
+__pycache__/
